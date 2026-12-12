@@ -1,7 +1,7 @@
 ---
 name: pdpa-sri-lanka
 description: Sri Lanka Personal Data Protection Act (PDPA, No. 9 of 2022 as amended by No. 22 of 2025) for developers. Use when building, reviewing or documenting software that handles personal data of people in Sri Lanka, or for any PDPA / Sri Lanka data-protection question. Covers schemas and forms collecting NIC, phone, email, location, health or children's data; consent; privacy notices/policies; retention; logging; security; hosting abroad (AWS, Supabase, Vercel, Firebase) and LLM APIs; vendor/processor contracts; DPIAs; DPOs; data breaches; data subject requests; what is in force from 1 January 2027. Also for comparing with GDPR or India's DPDP.
-license: Apache-2.0 (skill text and code). Legislation and DPA texts in references/source are official Sri Lankan government publications reproduced for reference.
+license: MIT (skill text and templates). Legislation and DPA texts in references/source are official Sri Lankan government publications reproduced for reference.
 ---
 
 # PDPA Sri Lanka for developers
