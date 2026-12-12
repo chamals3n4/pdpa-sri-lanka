@@ -16,17 +16,88 @@ GitHub Copilot, Codex, and any other tool that supports `SKILL.md`.
 
 ## Install
 
-Run the following command in your project:
+Choose the option that matches your tool:
 
-```sh
-npx skills add chamals3n4/pdpa-sri-lanka
-```
+- [Skills CLI](#skills-cli-recommended): Claude Code, Codex, Cursor, GitHub
+  Copilot, Gemini CLI, and other agents
+- [Claude.ai and Claude desktop](#claudeai-and-claude-desktop): upload in the
+  browser or the desktop app
+- [Manual install](#manual-install): copy the folder yourself
 
-To install it for all your projects, add the `-g` flag:
+### Skills CLI (recommended)
+
+You need [Node.js](https://nodejs.org) installed.
+
+1. Open a terminal in your project folder.
+1. Run the following command:
+
+   ```sh
+   npx skills add chamals3n4/pdpa-sri-lanka
+   ```
+
+1. When prompted, select the agents you use.
+
+To install the skill for all your projects instead of one, add the `-g` flag:
 
 ```sh
 npx skills add chamals3n4/pdpa-sri-lanka -g
 ```
+
+### Claude.ai and Claude desktop
+
+Skills are available on all Claude plans. On Team and Enterprise plans, an
+admin must allow them.
+
+1. Download the skill:
+   1. On this repository's GitHub page, click **Code** > **Download ZIP**.
+   1. Unzip the file and rename the folder from `pdpa-sri-lanka-main` to
+      `pdpa-sri-lanka`. The folder name must match the skill name.
+   1. Compress the `pdpa-sri-lanka` folder into a new ZIP file.
+1. Turn on code execution. Go to **Settings** > **Capabilities** and turn on
+   **Code execution and file creation**. In newer layouts, this setting is
+   called **Create and edit files**.
+1. Upload the skill:
+   1. In the sidebar, click **Plugins**, or go to
+      [claude.ai/plugins](https://claude.ai/plugins).
+   1. Click **Add** > **Upload plugin**.
+   1. Select the ZIP file you created.
+
+The skill appears under **Your plugins**.
+
+> [!NOTE]
+> If your sidebar shows **Customize** instead of **Plugins**, go to
+> **Customize** > **Skills**, click **+** > **Create skill** >
+> **Upload a skill**, and select the ZIP file.
+
+### Manual install
+
+1. Download the skill: click **Code** > **Download ZIP**, unzip it, and rename
+   the folder to `pdpa-sri-lanka`.
+1. Move the folder into the skills directory for your tool:
+
+   | Tool | One project | All projects |
+   | --- | --- | --- |
+   | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+   | Codex | `.agents/skills/` | `~/.agents/skills/` |
+   | Cursor | `.cursor/skills/` | `~/.cursor/skills/` |
+   | GitHub Copilot (VS Code) | `.github/skills/` | `~/.copilot/skills/` |
+   | Gemini CLI | `.gemini/skills/` | `~/.gemini/skills/` |
+
+   For example, a Claude Code project install ends up at
+   `.claude/skills/pdpa-sri-lanka/SKILL.md`.
+
+1. Restart your agent so it loads the skill.
+
+### Check the installation
+
+Ask your agent a PDPA question, for example:
+
+```text
+Which parts of the PDPA are in force on 1 January 2027?
+```
+
+If the skill is loaded, the answer cites sections of the Act and mentions
+Gazette Extraordinary No. 2498/16.
 
 ## What it does
 
